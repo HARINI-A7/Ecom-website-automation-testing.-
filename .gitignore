@@ -1,0 +1,18 @@
+# Build & test output
+target/
+bin/
+test-output/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Eclipse IDE files
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
